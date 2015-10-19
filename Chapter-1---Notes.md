@@ -1,7 +1,7 @@
 #### Data Structures
 
 Data Structure | Advantages | Disadvantages
---------------   -----------  -------------
+-------------- | -----------| -------------
 Array          | Quick insertion, 
                  very fast access 
              if index known | Slow search, slow deletion, fixed size.
